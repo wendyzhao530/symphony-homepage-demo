@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__95c12171-9a35-4cd9-aef0-4dfbbb60edfb__use_figma",
+      "Bash(npx create-next-app@latest symphony --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npm run:*)",
+      "Bash(mkdir -p \"/Users/bytedance/Documents/miniapp-unification-ideation_q2-2026 copy/symphony/.claude\")",
+      "Bash(\"/Users/bytedance/Documents/miniapp-unification-ideation_q2-2026 copy/symphony/.claude/launch.json\":*)",
+      "Bash(mkdir -p \"/Users/bytedance/Documents/miniapp-unification-ideation_q2-2026 copy/.claude\")",
+      "Bash(\"/Users/bytedance/Documents/miniapp-unification-ideation_q2-2026 copy/.claude/launch.json\":*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(xargs kill:*)",
+      "mcp__figma__get_design_context",
+      "mcp__figma__search_design_system",
+      "mcp__figma__get_screenshot",
+      "mcp__figma__whoami",
+      "Bash(npx tsc:*)",
+      "Bash(find '/Users/bytedance/Documents/miniapp-unification-ideation_q2-2026 copy/symphony' -not -path */node_modules/* -not -path */.next/* -name *.env* -o -name .gitignore -o -name README*)",
+      "Bash(kill 95866)"
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* TikTok Sans Display local fonts */
+@font-face {
+  font-family: "TikTok Sans Display";
+  src: url("/fonts/TikTok-Sans-Display-Light.otf") format("opentype");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TikTok Sans Display";
+  src: url("/fonts/TikTok-Sans-Display-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TikTok Sans Display";
+  src: url("/fonts/TikTok-Sans-Display-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TikTok Sans Display";
+  src: url("/fonts/TikTok-Sans-Display-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TikTok Sans Display";
+  src: url("/fonts/TikTok-Sans-Display-Black.otf") format("opentype");
+  font-weight: 900;
+  font-display: swap;
+}
+
+/* TikTok Sans local fonts */
+@font-face {
+  font-family: "TikTok Sans";
+  src: url("/fonts/TikTokSans-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TikTok Sans";
+  src: url("/fonts/TikTokSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TikTok Sans";
+  src: url("/fonts/TikTokSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TikTok Sans";
+  src: url("/fonts/TikTokSans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TikTok Sans";
+  src: url("/fonts/TikTokSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TikTok Sans";
+  src: url("/fonts/TikTokSans-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TikTok Sans";
+  src: url("/fonts/TikTokSans-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-display: swap;
+}
+
+@theme {
+  /* Symphony Design Tokens — Light Mode */
+  --color-primary-fill: #009995;
+  --color-primary-fill-hover: #008581;
+  --color-primary-fill-low: #9EE1DD;
+  --color-primary-on-fill: #FFFFFF;
+  --color-primary-on-fill-low: #002C2B;
+  --color-primary-surface: #FFFFFF;
+  --color-primary-surface1: #F2FDFC;
+  --color-primary-surface2: #E8FBF9;
+  --color-primary-surface3: #D7F2F0;
+  --color-primary-on-surface: #017976;
+  --color-primary-on-surface-hover: #016663;
+
+  /* Neutral */
+  --color-neutral-surface: #FFFFFF;
+  --color-neutral-surface1: #F8F8F9;
+  --color-neutral-surface2: #F2F3F3;
+  --color-neutral-surface3: #ECECED;
+  --color-neutral-fill-high: #212121;
+  --color-neutral-fill: #87898B;
+  --color-neutral-fill-low: #D3D4D5;
+  --color-neutral-fill-low-inverse: #ECECED;
+  --color-neutral-on-fill: #FFFFFF;
+  --color-neutral-on-fill-low: #212121;
+  --color-neutral-high-on-surface: #121212;
+  --color-neutral-on-surface: #6D6E70;
+  --color-neutral-low-on-surface: #87898B;
+  --color-neutral-overlay-high: #262627;
+
+  /* Dark surface (nav) */
+  --color-dark-surface: #121212;
+  --color-dark-surface1: #212121;
+  --color-dark-surface2: #343435;
+  --color-dark-surface3: #404142;
+  --color-dark-fill-high: #E1E1E2;
+  --color-dark-on-surface: #A9ABAC;
+  --color-dark-primary-fill: #31BDB8;
+  --color-dark-primary-surface2: #003B3A;
+  --color-dark-primary-on-surface: #6FD5D1;
+
+  /* Typography */
+  --font-size-10: 10px;
+  --font-size-12: 12px;
+  --font-size-14: 14px;
+  --font-size-16: 16px;
+  --font-size-24: 24px;
+  --font-size-28: 28px;
+  --font-size-32: 32px;
+
+  /* Spacing */
+  --spacing-sidebar-collapsed: 56px;
+  --spacing-sidebar-expanded: 224px;
+  --spacing-topnav: 64px;
+
+  /* Shadows */
+  --shadow-level3: 0px 8px 20px 0px rgba(0,0,0,0.12);
+  --shadow-level4: 0px 8px 28px 0px rgba(0,0,0,0.12);
+}
+
+/**
+ * App dark theme — maps same semantic names as light (Symphony Dark Theme–aligned).
+ * Light reference: https://www.figma.com/design/M3Yqgyj8TbxbVOMgEVEroW/Symphony-Dark-Theme?node-id=18077-25149
+ * Dark reference: https://www.figma.com/design/M3Yqgyj8TbxbVOMgEVEroW/Symphony-Dark-Theme?node-id=18077-28031
+ */
+html.dark {
+  --color-primary-fill: #31bdb8;
+  --color-primary-fill-hover: #4ac9c4;
+  --color-primary-fill-low: #1a4a48;
+  --color-primary-on-fill: #ffffff;
+  --color-primary-on-fill-low: #002c2b;
+  --color-primary-surface: #0f1a1a;
+  --color-primary-surface1: #0d2423;
+  --color-primary-surface2: #0a2e2c;
+  --color-primary-surface3: #083835;
+  --color-primary-on-surface: #6fd5d1;
+  --color-primary-on-surface-hover: #8ae0dc;
+
+  --color-neutral-surface: #121212;
+  --color-neutral-surface1: #1a1a1a;
+  --color-neutral-surface2: #242424;
+  --color-neutral-surface3: #2e2e2e;
+  --color-neutral-fill-high: #f3f3f4;
+  --color-neutral-fill: #a9abac;
+  --color-neutral-fill-low: #4a4a4c;
+  --color-neutral-fill-low-inverse: #343435;
+  --color-neutral-on-fill: #121212;
+  --color-neutral-on-fill-low: #f3f3f4;
+  /* Dark “high on surface” (Figma neutral/highOnSurface) */
+  --color-neutral-high-on-surface: #e1e1e2;
+  --color-neutral-on-surface: #a9abac;
+  --color-neutral-low-on-surface: #87898b;
+  --color-neutral-overlay-high: #e1e1e2;
+
+  --shadow-level3: 0px 8px 20px 0px rgba(0, 0, 0, 0.45);
+  --shadow-level4: 0px 8px 28px 0px rgba(0, 0, 0, 0.55);
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  html {
+    height: 100%;
+    overflow: hidden;
+  }
+
+  body {
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--color-neutral-surface);
+    color: var(--color-neutral-high-on-surface);
+    font-family: "TikTok Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  /* Preflight resets button cursor; keep pointer on interactive controls */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  a[href] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [role="button"][aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .sidebar-transition {
+    transition: width 220ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .fade-in {
+    animation: fadeIn 150ms ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D3D4D5; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #A9ABAC; }
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #4a4a4c;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #6d6e70;
+}
+
+/* Homepage: solid neutral/surface underlay, then home_bg.png on top */
+html.dark .home-page-surface {
+  background-color: #121212 !important;
+}
+
+/* Photo layer sits above .home-page-surface (same z-0; later in DOM paints on top) */
+.home-fixed-bg {
+  opacity: 0.5;
+}
+
+html.dark .home-fixed-bg {
+  /* Easier to see over #121212 now that decorative gradient is off in dark */
+  opacity: 0.52;
+  filter: saturate(0.9) brightness(0.68);
+}
+
+/* Prompt box toolbar: raster icons → same as neutral/highOnSurface as text */
+.prompt-toolbar .prompt-toolbar-icon img {
+  display: block;
+  filter: brightness(0) saturate(100%);
+  opacity: 0.92;
+}
+
+html.dark .prompt-toolbar .prompt-toolbar-icon img {
+  /* Match --color-neutral-high-on-surface (#e1e1e2) for raster + icons */
+  filter: brightness(0) invert(88.5%);
+  opacity: 1;
+}
+
+/* Side nav raster icons → neutral/highOnSurface (light: #121212, dark: near #f3f3f4) */
+aside.sidebar-transition .side-nav-icon img {
+  filter: brightness(0) saturate(100%);
+  opacity: 0.92;
+}
+
+html.dark aside.sidebar-transition .side-nav-icon img {
+  filter: brightness(0) invert(88.5%);
+  opacity: 1;
+}
+
+/* Active row: tint icon toward primary on-surface in dark */
+html.dark aside.sidebar-transition .side-nav-icon--active img {
+  filter: brightness(0) saturate(100%) invert(84%) sepia(19%) saturate(534%) hue-rotate(122deg)
+    brightness(97%) contrast(92%);
+  opacity: 1;
+}
+
+/* Dark: solid #121212 + home_bg only — no teal/blue decorative gradient on top */
+html.dark .symphony-bg-gradient {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Creative agent: same neutral surface as page, no inner gradient band */
+html.dark .creative-agent-chat-bg {
+  background: var(--color-neutral-surface) !important;
+}
+
+html.dark .creative-agent-composer-strip {
+  background: var(--color-neutral-surface) !important;
+}
