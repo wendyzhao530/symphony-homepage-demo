@@ -297,27 +297,6 @@ export default function PromptBox({
               />
             </div>
 
-            {/* TikTok trend button — KsButton size="sm": filled gray pill, no border */}
-            <button
-              type="button"
-              className="flex items-center gap-1 transition-colors hover:bg-[var(--color-neutral-surface3)]"
-              style={{
-                height: "28px",
-                padding: "0 8px",
-                backgroundColor: "var(--color-neutral-surface1)",
-                borderRadius: "9999px",
-                fontSize: "12px",
-                fontWeight: 500,
-                lineHeight: "16px",
-                letterSpacing: 0,
-                color: "var(--color-neutral-high-on-surface)",
-              }}
-            >
-              <span className="prompt-toolbar-icon inline-flex items-center justify-center">
-                <IconAsset name="icon_plus-add.svg" size={14} alt="" />
-              </span>
-              <span>TikTok trend</span>
-            </button>
 
             {/* Model picker — KsButton size="sm": filled gray pill, no border */}
             <div ref={modelRef} className="relative">
